@@ -1,0 +1,25 @@
+.container {
+  font-family: 'TTLakes-Regular';
+  margin: auto;
+  display: none;
+
+  &__sidebar {
+    width: 320px;
+    height: auto;
+    box-shadow: 15px 0px 30px rgb(204, 203, 203);
+    padding: 5px 0 50px;
+  }
+   @media only screen and (min-width: 1120px) {
+   
+      display:flex;
+      &__sidebar{
+        box-shadow: none;
+      }
+      
+    }
+
+    
+  }
+
+
+
